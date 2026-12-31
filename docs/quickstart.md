@@ -189,8 +189,8 @@ You can assign as many content views to `jammy-qa` as you want, each with its ow
 curl -X POST https://<HOST>/api/servers \
   -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
   -d '{
-    "hostname": "web01.atechlab.net",
-    "ip_address": "10.10.20.30",
+    "hostname": "web01.example.com",
+    "ip_address": "192.0.2.30",
     "ssh_user": "root",
     "environment_id": "'$ENV_ID'"
   }'
